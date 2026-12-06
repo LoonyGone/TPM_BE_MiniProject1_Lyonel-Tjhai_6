@@ -1,0 +1,13 @@
+{
+  "name": "tpm_be_miniproject1_lyonel-tjhai_6",
+  "version": "1.0.0",
+  "description": "TPM Week 1",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "Lyonel Tjhai",
+  "license": "ISC",
+  "type": "commonjs"
+}
